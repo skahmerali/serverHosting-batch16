@@ -1,0 +1,15 @@
+{
+  "name": "serverhosting-bath16",
+  "version": "1.0.0",
+  "description": "practice hosting server through vercel",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "sk ahmer ali",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
